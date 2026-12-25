@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# 虚拟环境
+venv/
+.venv/
+
+# 混进来的前端依赖
+node_modules/
+
+# 上传的图片：忽略内容，保留目录
+flask_shop/static/upload/*
+!flask_shop/static/upload/.gitkeep
+
+# 本地密钥
+.env
+local_settings.py
+
+# IDE / 系统
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db

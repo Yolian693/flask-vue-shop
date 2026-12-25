@@ -1,0 +1,22 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+flask-shop/venv/
+flask-shop/.venv/
+flask-shop/instance/
+flask-shop/.env
+flask-shop/products_backup.json
+
+# ---------- Node ----------
+vue-shop/node_modules/
+vue-shop/dist/
+
+# ---------- 数据库备份（含真实数据，绝不入库）----------
+*.sql
+
+# ---------- IDE / 系统 ----------
+.vscode/
+*.code-workspace
+.idea/
+.DS_Store
+Thumbs.db

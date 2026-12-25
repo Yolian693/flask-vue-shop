@@ -1,0 +1,28 @@
+{
+  "name": "vue-demo",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "serve": "vue-cli-service serve",
+    "build": "vue-cli-service build"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.2",
+    "@tinymce/tinymce-vue": "5.0.0",
+    "axios": "^1.23.0",
+    "core-js": "^3.8.3",
+    "echarts": "^6.1.0",
+    "element-plus": "^2.14.9",
+    "register-service-worker": "^1.7.2",
+    "tinymce": "6.2.0",
+    "unplugin-auto-import": "^21.1.0",
+    "unplugin-vue-components": "^32.1.0",
+    "vue": "^3.2.13",
+    "vue-router": "^4.6.5"
+  },
+  "devDependencies": {
+    "@vue/cli-plugin-babel": "~5.0.0",
+    "@vue/cli-plugin-pwa": "~5.0.0",
+    "@vue/cli-service": "~5.0.0"
+  }
+}
